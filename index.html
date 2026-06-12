@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uma Jornada Escrita nas Estrelas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky"><div class="nebula"></div><div id="stars"></div></div>
+
+<header>
+<h1>Para Marcos ❤️</h1>
+<p>Uma jornada escrita nas estrelas • Desde 08/10/2025</p>
+</header>
+
+<nav>
+<button onclick="openTab('inicio',this)" class="tab active">Início</button>
+<button onclick="openTab('carta',this)" class="tab">Carta</button>
+<button onclick="openTab('jornada',this)" class="tab">Jornada</button>
+<button onclick="openTab('segredo',this)" class="tab">Segredo</button>
+</nav>
+
+<section id="inicio" class="content active">
+<h2>Bem-vindo</h2>
+<p>Entre tantos caminhos possíveis, encontrei você.</p>
+<div id="contador"></div>
+</section>
+
+<section id="carta" class="content">
+<h2>Carta</h2>
+<p id="textoCarta"></p>
+</section>
+
+<section id="jornada" class="content">
+<h2>Nossa Jornada</h2>
+<ul>
+<li>✨ 08/10/2025 — O começo</li>
+<li>❤️ Construindo memórias</li>
+<li>⭐ 8 meses de caminhada</li>
+<li>🏡 Até ficarmos velhinhos</li>
+</ul>
+</section>
+
+<section id="segredo" class="content">
+<h2>Segredo</h2>
+<input id="senha" placeholder="Digite marcos">
+<button onclick="verificarSenha()">Abrir</button>
+<div id="msg" style="display:none">
+<p>Depois de todos os caminhos possíveis, eu escolheria você novamente.</p>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
